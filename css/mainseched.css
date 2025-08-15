@@ -1,0 +1,51 @@
+.mainseched{
+    padding-bottom: 117px   ;
+}
+.sechedota{
+    display: flex;
+    gap: 118px;
+    align-items: center;
+}
+.sechedimg{
+    width: 56px;
+    height: 56px;
+}
+.sechedh2{
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 40px;
+    color: #0D0C5C; 
+}
+.seched{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.sechedfrnp{
+    padding: 17px 21px;
+    width: 386px;
+    height: 63px ;
+    border-radius: 20px;
+    background-color: black;
+    border: none;
+    font-size: 24px;
+}
+.sechedbtn{
+    width: 116px;
+    height: 63px;
+    background-color: #0D0D5B;
+    border-radius: 20px;
+    border: none;
+    font-size: 24px;
+    color: white;
+}
+.sechedimg{
+    width: 40px;
+    height: 40px;
+}
+.seched3h2{
+font-size: 30px;
+width: 206px;
+color: var(--satoor);
+}

@@ -1,0 +1,24 @@
+@import url('./header.css');
+@import url('./main.css');
+@import url('./mainseched.css');
+@import url('./mainsecmi.css');
+@import url('./footer.css');
+
+:root {
+    --satoor: #EF400F;
+    --Jaska: #363853;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+
+}
+.con{
+    max-width: 100%;
+    width: 80%;
+    margin: 0 auto;
+}

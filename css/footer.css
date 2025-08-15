@@ -1,0 +1,32 @@
+.footer{
+    background-color: white;
+    box-shadow: 4px -3px 3px #00000080;
+    padding: 23px 0;
+}
+.fona{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1245px;
+}
+.fonah2{
+    width: 163px;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: black;
+}
+.fonafi{
+    width: 118px;
+    height: 32px;
+}
+.fonap{
+    text-decoration: underline;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+}

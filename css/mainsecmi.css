@@ -1,0 +1,41 @@
+.masemiota{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 1237px;
+}
+.masemibola{
+    padding-top: 44px;
+    width: 290px;
+    height: 290px;
+    border-radius: 30px;
+    background-color: white;
+    box-shadow: 0px 0px 5px 4px #00000040;
+}
+.masemifi{
+    margin: 0 auto;
+    width: 184px;
+    height: 118px;
+}
+.masemih2{
+    padding-top: 10px;
+    font-size: 15px;
+    color: #000000;
+    text-align: center;
+}
+.maseminev{
+    display: flex;
+    gap: 10px;
+    padding: 17px 94px;
+    color: #000000AB;
+}
+.maseminefi{
+    width: 18px;
+    height: 18px;
+}
+.masemibop{
+    color: black;
+    opacity: 75%;
+    font-size: 13px;
+    text-align: center;
+}
